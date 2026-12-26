@@ -43,14 +43,14 @@ _basic_harden=y
 ######################
 ##########
 ####
-_major=7.3
-_minor=11
+_major=7.4
+_minor=0
 _srcname=linux-${_major}
 _lockdown=kelvie/917d456cb572325aae8e3bd94a9c1350/raw/74516829883c7ee7b2216938550d55ebcb7be609
 pkgbase=linux-clear-llvm
 pkgname=('linux-clear-llvm' 'linux-clear-llvm-headers')
 pkgver=${_major}.${_minor}
-pkgrel=1
+pkgrel=0
 pkgdesc='Clear Linux'
 arch=('x86_64')
 url="https://github.com/rhee876527/pUIljsNMaqW"
@@ -69,7 +69,7 @@ fi
 
 source=(
   "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-${_major}.tar.xz"
-  "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-${_major}.tar.sign"
+  #"https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-${_major}.tar.sign"
   "https://cdn.kernel.org/pub/linux/kernel/v7.x/patch-${pkgver}.xz"
   "https://github.com/clearlinux-pkgs/linux/archive/6.15.7-1591.tar.gz"
   "https://gist.githubusercontent.com/${_lockdown}/0001-Add-a-lockdown_hibernate-parameter.patch"
@@ -82,7 +82,7 @@ validpgpkeys=(
 )
 
 b2sums=('b7fb8c74de664fdd0cd7b42afff2720bda5c4bdb2ffffa80a745c5fecd029c6fe739a3ecbdaa5c5e27194a8acb9bf861271e7bafe6eb475bb3ccd6862e4caf60'
-        'SKIP'
+        #'SKIP'
         '89786a4dc82e2894fc1778a652c51f3d200bf7c5d9f394d1befd9a2315451e6d6963882a4f758889d56f3896ce019b750d9432c29c2215b660e832c4d2ce7b54'
         '9cfb071f5f8228706dfee3c17409af3956c8db9b32a097a6d638eefadb58708e5f7779e9c5030f52ecfd2acfc2789d0fc57c10a10c4c37e8a79878a3990e8aea'
         '77f7769745dfd4d0db6e6729dca34f75fc08c5e6e2969ebd7ef968d18ed2044a89bff5f03d9dff9d451d71ad98cb5958188b910fe2a68e6ef5cccaa36cd693b2'
