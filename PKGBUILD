@@ -152,7 +152,16 @@ prepare() {
         src="${src##*/}"
         [[ $src = *.patch ]] || continue
         echo "Applying patch $src..."
-        patch -Np1 < "../$src"
+        if [ "$src" = "0001-Add-a-lockdown_hibernate-parameter.patch" ]; then
+            # Pinned 2022 gist patch: 7.4 added arch_hibernation_available() to
+            # hibernation_available(), changing hunk #2's trailing context.
+            # Fuzz 3 ignores surrounding context and still requires the actual
+            # changed line to match, so the patch applies without editing the
+            # checksum-pinned source file.
+            patch -Np1 --fuzz=3 < "../$src"
+        else
+            patch -Np1 < "../$src"
+        fi
     done
 
     ### Setting config
