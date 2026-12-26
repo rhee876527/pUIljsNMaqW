@@ -69,8 +69,8 @@ fi
 
 source=(
   "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-${_major}.tar.xz"
-  #"https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-${_major}.tar.sign"
-  "https://cdn.kernel.org/pub/linux/kernel/v7.x/patch-${pkgver}.xz"
+  "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-${_major}.tar.sign"
+  #"https://cdn.kernel.org/pub/linux/kernel/v7.x/patch-${pkgver}.xz"
   "https://github.com/clearlinux-pkgs/linux/archive/6.15.7-1591.tar.gz"
   "https://gist.githubusercontent.com/${_lockdown}/0001-Add-a-lockdown_hibernate-parameter.patch"
   "config::https://gitlab.archlinux.org/archlinux/packaging/packages/linux/-/raw/main/config.x86_64"
